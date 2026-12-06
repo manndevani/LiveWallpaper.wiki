@@ -21,7 +21,7 @@
 
 ## 🛠️ Next
 
-| | |
+| Feature | What it means for you |
 |---|---|
 | ⌨️ **Settings with the keyboard** | Move between controls with Tab and change them with the keyboard, so a mouse isn't needed. |
 | 🔊 **Screen readers** | Every part of the Settings window readable by Narrator and other screen readers. |
@@ -31,7 +31,7 @@
 
 ## 🗺️ Later
 
-| | |
+| Feature | What it means for you |
 |---|---|
 | 🍎 **macOS and Android** | Both are planned and will reuse the same built-in wallpapers. |
 | 📱 **iPhone and iPad** | iOS doesn't allow live wallpapers, so the plan is to export a wallpaper as a video or Live Photo. |
@@ -42,7 +42,7 @@
 
 ## 🚫 Won't be added
 
-| | |
+| What | Why |
 |---|---|
 | 🔇 **Sound** | Wallpapers stay silent by design. |
 | 🧩 **Running programs that come with a wallpaper** | This keeps your PC safe, so Wallpaper Engine scene and application wallpapers can't be shown. |

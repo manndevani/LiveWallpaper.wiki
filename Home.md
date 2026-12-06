@@ -17,9 +17,9 @@
 
 ## Start here
 
-| | |
+| You want to | Go here |
 |---|---|
 | ⬇️ **Download** | Get the [latest release](https://github.com/manndevani/LiveWallpaper/releases/latest). Unzip it and run `livewall.exe`. No installer, no admin rights. |
-| 📖 **How to use it** | The [README](https://github.com/manndevani/LiveWallpaper#readme) covers wallpapers, Settings, the lock screen and smart pausing. |
-| 🗺️ **What's coming** | The [[Roadmap]]: what just arrived, what's next and what won't be added. |
-| 💬 **Ideas and problems** | [Open an issue](https://github.com/manndevani/LiveWallpaper/issues/new). Pause for apps started that way. |
+| 📖 **Learn how to use it** | The [README](https://github.com/manndevani/LiveWallpaper#readme) covers wallpapers, Settings, the lock screen and smart pausing. |
+| 🗺️ **See what's coming** | The [[Roadmap]]: what just arrived, what's next and what won't be added. |
+| 💬 **Share an idea or a problem** | [Open an issue](https://github.com/manndevani/LiveWallpaper/issues/new). Pause for apps started that way. |

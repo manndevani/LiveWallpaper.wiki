@@ -1,0 +1,1 @@
+<p align="center"><sub>livewall is free and open source (MIT) · <a href="https://github.com/manndevani/LiveWallpaper">GitHub</a> · <a href="https://github.com/manndevani/LiveWallpaper/releases/latest">Download</a> · <a href="https://github.com/manndevani/LiveWallpaper/issues/new">Suggest an idea</a></sub></p>

@@ -16,18 +16,14 @@
 
 | Version | What it does |
 |---|---|
+| **0.8.0** · Wallpaper Engine scenes | Plays scenes from the Steam Workshop with livewall's own player, if Wallpaper Engine is installed on the same PC (Windows only). Of 62 Workshop scenes tested, 48 look the same as in Wallpaper Engine (or as close as Wallpaper Engine is to itself). Scenes use more memory than other wallpapers: 100–380 MB. Settings is easier to read: one font, plain words, brighter grey text and a Scenes tab. |
+| **0.7.0** · Easier for everyone | Settings works with the keyboard and with Narrator and other screen readers, follows Windows' high-contrast themes and text size, can undo removing a wallpaper, and shows its version. If livewall ever stops unexpectedly, it starts the wallpaper again and offers to report it. |
 | **0.6.0** · Change wallpaper | livewall moves on to the next wallpaper by itself: every 5 minutes up to once a day, or each time you sign in, in order or shuffled. It waits while the wallpaper is paused. *Next wallpaper* in the tray menu moves on right away. |
 | **0.5.0** · Pause for apps | The wallpaper pauses while you use an app you picked, even in a small window. Suggested by [alvinbaek](https://github.com/alvinbaek) in [issue 1](https://github.com/manndevani/LiveWallpaper/issues/1). |
 
 ## 🛠️ Next
 
-| Feature | What it means for you |
-|---|---|
-| ⌨️ **Settings with the keyboard** | Move between controls with Tab and change them with the keyboard, so a mouse isn't needed. |
-| 🔊 **Screen readers** | Every part of the Settings window readable by Narrator and other screen readers. |
-| 🌗 **High contrast and larger text** | Settings follows Windows' high-contrast themes and text size. |
-| ↩️ **Undo when removing a wallpaper** | Removing a wallpaper from your list can be taken back. |
-| 🏷️ **Version number in Settings** | See which version you are running without digging through Windows. |
+Making more Workshop scenes look exactly as in Wallpaper Engine. [Tell us](https://github.com/manndevani/LiveWallpaper/issues/new) about one that looks different: Settings → *Scene options* → **Report it**.
 
 ## 🗺️ Later
 
@@ -45,5 +41,5 @@
 | What | Why |
 |---|---|
 | 🔇 **Sound** | Wallpapers stay silent by design. |
-| 🧩 **Running programs that come with a wallpaper** | This keeps your PC safe, so Wallpaper Engine scene and application wallpapers can't be shown. |
+| 🧩 **Running programs that come with a wallpaper** | This keeps your PC safe, so Wallpaper Engine's *application* wallpapers (which are programs) can't be shown. Its scenes can: livewall draws them itself. |
 | 🪶 **Anything that costs more while you aren't looking** | Pausing when nobody can see it is the whole point. |

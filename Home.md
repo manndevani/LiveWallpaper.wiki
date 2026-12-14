@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Free, open-source live wallpaper for Windows 10, 11 and Linux.</b><br>
-  It pauses whenever nobody can see it, so it costs almost nothing.
+  It pauses whenever nobody can see it, and then costs almost nothing.
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 | You want to | Go here |
 |---|---|
-| ⬇️ **Download** | Get the [latest release](https://github.com/manndevani/LiveWallpaper/releases/latest). Unzip it and run `livewall.exe`. No installer, no admin rights. |
+| ⬇️ **Download** | Get the [latest release](https://github.com/manndevani/LiveWallpaper/releases/latest). Unzip it and run `livewall.exe`. No admin rights; on first run it copies itself to `%LOCALAPPDATA%\Programs\livewall`. |
 | 📖 **Learn how to use it** | The [README](https://github.com/manndevani/LiveWallpaper#readme) covers wallpapers, Settings, the lock screen and smart pausing. |
 | 🗺️ **See what's coming** | The [[Roadmap]]: what just arrived, what's next and what won't be added. |
 | 💬 **Share an idea or a problem** | [Open an issue](https://github.com/manndevani/LiveWallpaper/issues/new). Pause for apps started that way. |
